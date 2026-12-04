@@ -45,15 +45,24 @@ def main():
             parts = line.split()
             group, path, codicon = parts[:3]
             colors = dict(zip(LIBRARIES, parts[3:5])) if len(parts) >= 5 else LIBRARIES
-            svg_path = source(codicon)
-            if svg_path is None:
+            # an icon no Codicon stands for: a picture of its own for each library, drawn as it is
+            extra = codicon[len('extra:'):] if codicon.startswith('extra:') else None
+            svg_path = None if extra else source(codicon)
+            if not extra and svg_path is None:
                 sys.exit('No Codicon ' + codicon)
-            with open(svg_path) as svg_file:
-                svg = svg_file.read().strip()
+            svg = ''
+            if svg_path:
+                with open(svg_path) as svg_file:
+                    svg = svg_file.read().strip()
             for library in LIBRARIES:
                 color = colors[library]
-                text = svg.replace('fill="currentColor"', 'fill="' + color + '"')
-                text = re.sub(r'<svg\b', '<svg data-codicon="' + codicon + '"', text, count=1)
+                if extra:
+                    suffix = '_dark' if library.endswith('_dark') else '_light'
+                    with open(os.path.join(ROOT, 'scripts', 'extra', extra + suffix + '.svg')) as extra_file:
+                        text = extra_file.read().strip()
+                else:
+                    text = svg.replace('fill="currentColor"', 'fill="' + color + '"')
+                    text = re.sub(r'<svg\b', '<svg data-codicon="' + codicon + '"', text, count=1)
                 target = os.path.join(TARGET, library, group, path + '.svg')
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 with open(target, 'w') as out:

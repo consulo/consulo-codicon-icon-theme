@@ -1,5 +1,7 @@
 # The Consulo icons with a true equivalent among the Codicons:
 # <icon group> <path in the group> <codicon> [<colour in light> <colour in dark>]
+# or, for an icon no Codicon stands for: <icon group> <path in the group> extra:<name> - scripts/extra/<name>_light.svg and
+# <name>_dark.svg, the icon Visual Studio Code itself shows for it
 # without a colour a Codicon is drawn in the colour of the icons of Visual Studio Code, with one in the colour
 # Visual Studio Code gives that icon
 consulo.platform.base.PlatformIconGroup general/add add
@@ -243,3 +245,5 @@ consulo.task.TaskIconGroup bug bug
 consulo.bookmark.BookmarkIconGroup action/bookmark bookmark
 consulo.bookmark.BookmarkIconGroup gutter/bookmark bookmark
 consulo.bookmark.BookmarkIconGroup toolWindow/bookmarks bookmark
+consulo.java.language.impl.JavaPsiImplIconGroup java extra:java
+consulo.java.language.impl.JavaPsiImplIconGroup fileTypes/java extra:java

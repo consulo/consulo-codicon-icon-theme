@@ -7,3 +7,6 @@ https://creativecommons.org/licenses/by/4.0/. They were recoloured, and their na
 each file as the data-codicon attribute.
 
 Everything else is licensed under the Apache License, Version 2.0.
+
+The icons in scripts/extra are the file icons of Visual Studio Code, from Seti UI, https://github.com/jesseweed/seti-ui,
+(c) Jesse Weed, licensed under the MIT license.
