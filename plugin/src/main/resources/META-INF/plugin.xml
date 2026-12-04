@@ -1,7 +1,6 @@
 <consulo-plugin url="https://github.com/consulo/consulo-codicon-icon-theme">
     <id>consulo.codicon.icon.theme</id>
     <name>Codicons Icon Theme</name>
-    <experimental>true</experimental>
     <version>SNAPSHOT</version>
     <vendor>consulo.io</vendor>
     <description>The Codicons of Visual Studio Code as an icon theme of Consulo</description>
