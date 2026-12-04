@@ -1,0 +1,85 @@
+# The Consulo icons with a true equivalent among the Codicons:
+# <icon group> <path in the group> <codicon> [<colour in light> <colour in dark>]
+# without a colour a Codicon is drawn in the colour of the icons of Visual Studio Code, with one in the colour
+# Visual Studio Code gives that icon
+consulo.platform.base.PlatformIconGroup general/add add
+consulo.platform.base.PlatformIconGroup general/remove remove
+consulo.platform.base.PlatformIconGroup general/settings settings-gear
+consulo.platform.base.PlatformIconGroup general/gearPlain gear
+consulo.platform.base.PlatformIconGroup general/filter filter
+consulo.platform.base.PlatformIconGroup general/error error #E51400 #F14C4C
+consulo.platform.base.PlatformIconGroup general/warning warning #BF8803 #CCA700
+consulo.platform.base.PlatformIconGroup general/information info #1A85FF #3794FF
+consulo.platform.base.PlatformIconGroup general/delete trash
+consulo.platform.base.PlatformIconGroup general/arrowDown chevron-down
+consulo.platform.base.PlatformIconGroup general/arrowUp chevron-up
+consulo.platform.base.PlatformIconGroup general/arrowLeft chevron-left
+consulo.platform.base.PlatformIconGroup general/arrowRight chevron-right
+consulo.platform.base.PlatformIconGroup general/contextHelp question
+consulo.platform.base.PlatformIconGroup general/web globe
+consulo.platform.base.PlatformIconGroup general/pin_tab pin
+consulo.platform.base.PlatformIconGroup actions/copy copy
+consulo.platform.base.PlatformIconGroup actions/refresh refresh
+consulo.platform.base.PlatformIconGroup actions/execute play #388A34 #89D185
+consulo.platform.base.PlatformIconGroup actions/close close
+consulo.platform.base.PlatformIconGroup actions/collapseall collapse-all
+consulo.platform.base.PlatformIconGroup actions/expandall expand-all
+consulo.platform.base.PlatformIconGroup actions/find search
+consulo.platform.base.PlatformIconGroup actions/search search
+consulo.platform.base.PlatformIconGroup actions/resume debug-continue #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup actions/pause debug-pause #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup actions/stepOut debug-step-out #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup actions/traceInto debug-step-into #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup actions/traceOver debug-step-over #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup actions/restart debug-restart #388A34 #89D185
+consulo.platform.base.PlatformIconGroup actions/suspend debug-stop #A1260D #F48771
+consulo.platform.base.PlatformIconGroup actions/edit edit
+consulo.platform.base.PlatformIconGroup actions/undo discard
+consulo.platform.base.PlatformIconGroup actions/redo redo
+consulo.platform.base.PlatformIconGroup actions/back arrow-left
+consulo.platform.base.PlatformIconGroup actions/forward arrow-right
+consulo.platform.base.PlatformIconGroup actions/addFile new-file
+consulo.platform.base.PlatformIconGroup actions/newFolder new-folder
+consulo.platform.base.PlatformIconGroup actions/download desktop-download
+consulo.platform.base.PlatformIconGroup actions/export export
+consulo.platform.base.PlatformIconGroup actions/help question
+consulo.platform.base.PlatformIconGroup actions/menu-saveall save-all
+consulo.platform.base.PlatformIconGroup actions/moreHorizontal ellipsis
+consulo.platform.base.PlatformIconGroup actions/moreVertical kebab-vertical
+consulo.platform.base.PlatformIconGroup actions/moveDown arrow-down
+consulo.platform.base.PlatformIconGroup actions/moveUp arrow-up
+consulo.platform.base.PlatformIconGroup actions/replace replace
+consulo.platform.base.PlatformIconGroup actions/showAsTree list-tree
+consulo.platform.base.PlatformIconGroup actions/diff diff
+consulo.platform.base.PlatformIconGroup actions/commit git-commit
+consulo.platform.base.PlatformIconGroup actions/rollback discard
+consulo.platform.base.PlatformIconGroup actions/lightning zap
+consulo.platform.base.PlatformIconGroup actions/intentionBulb lightbulb #DDB100 #FFCC00
+consulo.platform.base.PlatformIconGroup actions/quickfixBulb lightbulb-autofix #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup actions/regex regex
+consulo.platform.base.PlatformIconGroup actions/matchCase case-sensitive
+consulo.platform.base.PlatformIconGroup actions/words whole-word
+consulo.platform.base.PlatformIconGroup actions/preserveCase preserve-case
+consulo.platform.base.PlatformIconGroup actions/toggleSoftWrap word-wrap
+consulo.platform.base.PlatformIconGroup actions/pinTab pin
+consulo.platform.base.PlatformIconGroup nodes/class symbol-class #D67E00 #EE9D28
+consulo.platform.base.PlatformIconGroup nodes/interface symbol-interface #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup nodes/enum symbol-enum #D67E00 #EE9D28
+consulo.platform.base.PlatformIconGroup nodes/method symbol-method #652D90 #B180D7
+consulo.platform.base.PlatformIconGroup nodes/function symbol-function #652D90 #B180D7
+consulo.platform.base.PlatformIconGroup nodes/field symbol-field #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup nodes/constant symbol-constant
+consulo.platform.base.PlatformIconGroup nodes/property symbol-property
+consulo.platform.base.PlatformIconGroup nodes/parameter symbol-variable #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup nodes/namespace symbol-namespace
+consulo.platform.base.PlatformIconGroup nodes/package symbol-package
+consulo.platform.base.PlatformIconGroup nodes/event symbol-event #D67E00 #EE9D28
+consulo.platform.base.PlatformIconGroup nodes/struct symbol-structure
+consulo.platform.base.PlatformIconGroup nodes/folder folder
+consulo.platform.base.PlatformIconGroup nodes/folderOpened folder-opened
+consulo.platform.base.PlatformIconGroup nodes/homeFolder home
+consulo.platform.base.PlatformIconGroup nodes/star star-full
+consulo.platform.base.PlatformIconGroup nodes/starEmpty star-empty
+consulo.platform.base.PlatformIconGroup nodes/tag code
+consulo.platform.base.PlatformIconGroup nodes/plugin extensions
+consulo.platform.base.PlatformIconGroup nodes/target target

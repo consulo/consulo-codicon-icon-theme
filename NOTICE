@@ -1,0 +1,9 @@
+Codicons Icon Theme for Consulo
+
+The icons under plugin/src/main/resources/ICON-LIB are the Codicons of Visual Studio Code,
+https://github.com/microsoft/vscode-codicons, (c) Microsoft Corporation, licensed under the
+Creative Commons Attribution 4.0 International license (CC-BY-4.0),
+https://creativecommons.org/licenses/by/4.0/. They were recoloured, and their name was added to
+each file as the data-codicon attribute.
+
+Everything else is licensed under the Apache License, Version 2.0.
