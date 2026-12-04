@@ -83,3 +83,163 @@ consulo.platform.base.PlatformIconGroup nodes/starEmpty star-empty
 consulo.platform.base.PlatformIconGroup nodes/tag code
 consulo.platform.base.PlatformIconGroup nodes/plugin extensions
 consulo.platform.base.PlatformIconGroup nodes/target target
+consulo.execution.debug.ExecutionDebugIconGroup action/muteBreakpoints activate-breakpoints
+consulo.execution.debug.ExecutionDebugIconGroup action/restartDebugger debug-restart #388A34 #89D185
+consulo.execution.debug.ExecutionDebugIconGroup action/startDebugger debug-alt #388A34 #89D185
+consulo.execution.debug.ExecutionDebugIconGroup action/stepOut debug-step-out #007ACC #75BEFF
+consulo.execution.debug.ExecutionDebugIconGroup action/traceInto debug-step-into #007ACC #75BEFF
+consulo.execution.debug.ExecutionDebugIconGroup action/traceOver debug-step-over #007ACC #75BEFF
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpoint debug-breakpoint #E51400 #E51400
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpointValid debug-breakpoint #E51400 #E51400
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpointDisabled debug-breakpoint-disabled #848484 #848484
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpointInvalid debug-breakpoint-unverified #848484 #848484
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpointMethod debug-breakpoint-function #E51400 #E51400
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpointMethodValid debug-breakpoint-function #E51400 #E51400
+consulo.execution.debug.ExecutionDebugIconGroup breakpoint/breakpointMethodDisabled debug-breakpoint-function-disabled #848484 #848484
+consulo.execution.debug.ExecutionDebugIconGroup node/array symbol-array
+consulo.execution.debug.ExecutionDebugIconGroup thread/threadSuspended debug-pause
+consulo.execution.debug.ExecutionDebugIconGroup toolWindow/debug debug-alt
+consulo.execution.ExecutionIconGroup action/killProcess debug-stop #A1260D #F48771
+consulo.execution.ExecutionIconGroup console terminal
+consulo.execution.ExecutionIconGroup gutter/run play #388A34 #89D185
+consulo.execution.ExecutionIconGroup gutter/rerun debug-rerun #388A34 #89D185
+consulo.platform.base.PlatformIconGroup actions/cancel close
+consulo.platform.base.PlatformIconGroup actions/checked check
+consulo.platform.base.PlatformIconGroup actions/checked_selected check
+consulo.platform.base.PlatformIconGroup actions/closeDarkGrey close
+consulo.platform.base.PlatformIconGroup actions/findAndShowNextMatches arrow-down
+consulo.platform.base.PlatformIconGroup actions/findAndShowPrevMatches arrow-up
+consulo.platform.base.PlatformIconGroup actions/findAndShowNextMatchesSmall arrow-down
+consulo.platform.base.PlatformIconGroup actions/findAndShowPrevMatchesSmall arrow-up
+consulo.platform.base.PlatformIconGroup actions/nextOccurence arrow-down
+consulo.platform.base.PlatformIconGroup actions/previousOccurence arrow-up
+consulo.platform.base.PlatformIconGroup actions/menu-open folder-opened
+consulo.platform.base.PlatformIconGroup actions/menu-paste clippy
+consulo.platform.base.PlatformIconGroup actions/rerun debug-rerun #388A34 #89D185
+consulo.platform.base.PlatformIconGroup actions/searchWithHistory search
+consulo.platform.base.PlatformIconGroup actions/send send
+consulo.platform.base.PlatformIconGroup actions/show eye
+consulo.platform.base.PlatformIconGroup actions/toggleVisibility eye
+consulo.platform.base.PlatformIconGroup actions/swapPanels arrow-swap
+consulo.platform.base.PlatformIconGroup actions/matchCaseHovered case-sensitive
+consulo.platform.base.PlatformIconGroup actions/matchCaseSelected case-sensitive
+consulo.platform.base.PlatformIconGroup actions/regexHovered regex
+consulo.platform.base.PlatformIconGroup actions/regexSelected regex
+consulo.platform.base.PlatformIconGroup actions/wordsHovered whole-word
+consulo.platform.base.PlatformIconGroup actions/wordsSelected whole-word
+consulo.platform.base.PlatformIconGroup actions/preserveCaseHover preserve-case
+consulo.platform.base.PlatformIconGroup actions/preserveCaseSelected preserve-case
+consulo.platform.base.PlatformIconGroup actions/intentionBulbGrey lightbulb
+consulo.platform.base.PlatformIconGroup actions/forceRefresh refresh
+consulo.platform.base.PlatformIconGroup actions/install desktop-download
+consulo.platform.base.PlatformIconGroup actions/splitHorizontally split-vertical
+consulo.platform.base.PlatformIconGroup actions/splitVertically split-horizontal
+consulo.platform.base.PlatformIconGroup actions/exit sign-out
+consulo.platform.base.PlatformIconGroup actions/loginAvatar account
+consulo.platform.base.PlatformIconGroup fileTypes/any_type file
+consulo.platform.base.PlatformIconGroup fileTypes/text file-text
+consulo.platform.base.PlatformIconGroup fileTypes/archive file-zip
+consulo.platform.base.PlatformIconGroup fileTypes/binary file-binary
+consulo.platform.base.PlatformIconGroup general/balloonError error #E51400 #F14C4C
+consulo.platform.base.PlatformIconGroup general/balloonInformation info #1A85FF #3794FF
+consulo.platform.base.PlatformIconGroup general/balloonWarning warning #BF8803 #CCA700
+consulo.platform.base.PlatformIconGroup general/notificationError error #E51400 #F14C4C
+consulo.platform.base.PlatformIconGroup general/notificationInfo info #1A85FF #3794FF
+consulo.platform.base.PlatformIconGroup general/notificationWarning warning #BF8803 #CCA700
+consulo.platform.base.PlatformIconGroup general/errorDialog error #E51400 #F14C4C
+consulo.platform.base.PlatformIconGroup general/informationDialog info #1A85FF #3794FF
+consulo.platform.base.PlatformIconGroup general/warningDialog warning #BF8803 #CCA700
+consulo.platform.base.PlatformIconGroup general/questionDialog question #1A85FF #3794FF
+consulo.platform.base.PlatformIconGroup general/externalTools tools
+consulo.platform.base.PlatformIconGroup general/inlineAdd add
+consulo.platform.base.PlatformIconGroup general/inlineAddHover add
+consulo.platform.base.PlatformIconGroup general/inline_edit edit
+consulo.platform.base.PlatformIconGroup general/inspectionsEye eye
+consulo.platform.base.PlatformIconGroup general/inspectionsOK check
+consulo.platform.base.PlatformIconGroup general/inspectionsError error
+consulo.platform.base.PlatformIconGroup general/inspectionsWarning warning
+consulo.platform.base.PlatformIconGroup general/locate target
+consulo.platform.base.PlatformIconGroup general/modified circle-filled
+consulo.platform.base.PlatformIconGroup general/hideToolWindow chrome-minimize
+consulo.platform.base.PlatformIconGroup general/reset discard
+consulo.platform.base.PlatformIconGroup graph/zoomIn zoom-in
+consulo.platform.base.PlatformIconGroup graph/zoomOut zoom-out
+consulo.platform.base.PlatformIconGroup hierarchy/classHierarchy type-hierarchy
+consulo.platform.base.PlatformIconGroup hierarchy/subtypes type-hierarchy-sub
+consulo.platform.base.PlatformIconGroup hierarchy/supertypes type-hierarchy-super
+consulo.platform.base.PlatformIconGroup ide/externalLink link-external
+consulo.platform.base.PlatformIconGroup ide/readonly lock
+consulo.platform.base.PlatformIconGroup ide/readwrite unlock
+consulo.platform.base.PlatformIconGroup ide/notification/close close
+consulo.platform.base.PlatformIconGroup ide/notification/closeHover close
+consulo.platform.base.PlatformIconGroup ide/notification/gear kebab-vertical
+consulo.platform.base.PlatformIconGroup ide/notification/gearHover kebab-vertical
+consulo.platform.base.PlatformIconGroup ide/notification/expand chevron-down
+consulo.platform.base.PlatformIconGroup ide/notification/collapse chevron-up
+consulo.platform.base.PlatformIconGroup nodes/abstractClass symbol-class #D67E00 #EE9D28
+consulo.platform.base.PlatformIconGroup nodes/anonymousClass symbol-class #D67E00 #EE9D28
+consulo.platform.base.PlatformIconGroup nodes/exceptionClass symbol-class #D67E00 #EE9D28
+consulo.platform.base.PlatformIconGroup nodes/abstractMethod symbol-method #652D90 #B180D7
+consulo.platform.base.PlatformIconGroup nodes/trait symbol-interface #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup nodes/variable symbol-variable #007ACC #75BEFF
+consulo.platform.base.PlatformIconGroup nodes/operatorMethod symbol-operator
+consulo.platform.base.PlatformIconGroup nodes/lambda symbol-function #652D90 #B180D7
+consulo.platform.base.PlatformIconGroup nodes/abstractStruct symbol-structure
+consulo.platform.base.PlatformIconGroup nodes/template symbol-snippet
+consulo.platform.base.PlatformIconGroup nodes/favorite star-full
+consulo.platform.base.PlatformIconGroup nodes/TreeOpen folder-opened
+consulo.platform.base.PlatformIconGroup nodes/TreeClosed folder
+consulo.platform.base.PlatformIconGroup nodes/desktop device-desktop
+consulo.platform.base.PlatformIconGroup runConfigurations/testPassed pass #388A34 #73C991
+consulo.platform.base.PlatformIconGroup runConfigurations/testFailed error #E51400 #F14C4C
+consulo.platform.base.PlatformIconGroup runConfigurations/testError error #E51400 #F14C4C
+consulo.platform.base.PlatformIconGroup runConfigurations/testIgnored circle-slash #848484 #848484
+consulo.platform.base.PlatformIconGroup runConfigurations/testSkipped circle-slash #848484 #848484
+consulo.platform.base.PlatformIconGroup runConfigurations/testNotRan circle-outline #848484 #848484
+consulo.platform.base.PlatformIconGroup runConfigurations/testUnknown question
+consulo.platform.base.PlatformIconGroup runConfigurations/testPaused debug-pause
+consulo.platform.base.PlatformIconGroup scope/problems warning
+consulo.platform.base.PlatformIconGroup status/success check
+consulo.platform.base.PlatformIconGroup toolwindows/notifications bell
+consulo.platform.base.PlatformIconGroup toolwindows/notificationsNew bell-dot
+consulo.platform.base.PlatformIconGroup toolwindows/notificationsNewImportant bell-dot
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowChanges source-control
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowDebugger debug-alt
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowFind search
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowHierarchy type-hierarchy
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowProject files
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowRun play
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowTodo checklist
+consulo.platform.base.PlatformIconGroup toolwindows/toolWindowMessages output
+consulo.platform.base.PlatformIconGroup toolwindows/webToolWindow globe
+consulo.platform.base.PlatformIconGroup vcs/branch git-branch
+consulo.platform.base.PlatformIconGroup vcs/merge git-merge
+consulo.platform.base.PlatformIconGroup vcs/history history
+consulo.platform.base.PlatformIconGroup vcs/stash git-stash
+consulo.platform.base.PlatformIconGroup welcome/openProject folder-opened
+consulo.platform.base.PlatformIconGroup welcome/fromVCS repo-clone
+consulo.platform.base.PlatformIconGroup welcome/preferences settings-gear
+consulo.platform.base.PlatformIconGroup welcome/help question
+consulo.platform.base.PlatformIconGroup welcome/createNewProject add
+consulo.platform.base.PlatformIconGroup diff/remove close
+consulo.platform.base.PlatformIconGroup diff/magicResolve wand
+consulo.versionControlSystem.VersionControlSystemIconGroup branch git-branch
+consulo.versionControlSystem.VersionControlSystemIconGroup commit git-commit
+consulo.versionControlSystem.VersionControlSystemIconGroup history history
+consulo.versionControlSystem.VersionControlSystemIconGroup merge git-merge
+consulo.versionControlSystem.distributed.DistributedVersionControlIconGroup incoming arrow-down
+consulo.versionControlSystem.distributed.DistributedVersionControlIconGroup outgoing arrow-up
+consulo.versionControlSystem.distributed.DistributedVersionControlIconGroup incomingOutgoing arrow-swap
+consulo.welcomeScreen.impl.internal.WelcomeScreenIconGroup open folder-opened
+consulo.welcomeScreen.impl.internal.WelcomeScreenIconGroup fromVcs repo-clone
+consulo.welcomeScreen.impl.internal.WelcomeScreenIconGroup newProject add
+consulo.review.ReviewIconGroup comment comment
+consulo.review.ReviewIconGroup review/commentUnread comment-unresolved
+consulo.review.ReviewIconGroup pullRequests git-pull-request
+consulo.review.ReviewIconGroup pullRequestOpen git-pull-request
+consulo.review.ReviewIconGroup pullRequestClosed git-pull-request-closed
+consulo.review.ReviewIconGroup addEmoji reactions
+consulo.task.TaskIconGroup bug bug
+consulo.bookmark.BookmarkIconGroup action/bookmark bookmark
+consulo.bookmark.BookmarkIconGroup gutter/bookmark bookmark
+consulo.bookmark.BookmarkIconGroup toolWindow/bookmarks bookmark

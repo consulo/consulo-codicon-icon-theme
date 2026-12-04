@@ -1,4 +1,4 @@
-<consulo-plugin url="https://github.com/consulo/codicon-icon-theme">
+<consulo-plugin url="https://github.com/consulo/consulo-codicon-icon-theme">
     <id>consulo.codicon.icon.theme</id>
     <name>Codicons Icon Theme</name>
     <experimental>true</experimental>
