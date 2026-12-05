@@ -12,4 +12,14 @@ The icons are generated from `scripts/mapping.txt` - one Consulo icon and its Co
 python3 scripts/generate.py <clone of microsoft/vscode-codicons>
 ```
 
-The Codicons are (c) Microsoft, licensed under CC-BY-4.0 - see [NOTICE](NOTICE).
+The file icons - Java, C#, XML, properties, JSON, JavaScript and the other file types Visual Studio Code has an icon
+for - are the ones its Seti file icon theme shows, made into pictures from the Seti font by `scripts/seti.py`, one per
+line of `scripts/seti.txt`, and mapped as `extra:<name>` in `scripts/mapping.txt`. It needs fontTools:
+
+```
+python3 scripts/seti.py <extensions/theme-seti/icons of a Visual Studio Code installation>
+python3 scripts/generate.py <clone of microsoft/vscode-codicons>
+```
+
+The Codicons are (c) Microsoft, licensed under CC-BY-4.0, and the Seti icons (c) Jesse Weed, licensed under MIT - see
+[NOTICE](NOTICE).

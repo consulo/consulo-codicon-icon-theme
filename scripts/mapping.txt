@@ -140,7 +140,6 @@ consulo.platform.base.PlatformIconGroup actions/exit sign-out
 consulo.platform.base.PlatformIconGroup actions/loginAvatar account
 consulo.platform.base.PlatformIconGroup fileTypes/any_type file
 consulo.platform.base.PlatformIconGroup fileTypes/text file-text
-consulo.platform.base.PlatformIconGroup fileTypes/archive file-zip
 consulo.platform.base.PlatformIconGroup fileTypes/binary file-binary
 consulo.platform.base.PlatformIconGroup general/balloonError error #E51400 #F14C4C
 consulo.platform.base.PlatformIconGroup general/balloonInformation info #1A85FF #3794FF
@@ -247,3 +246,23 @@ consulo.bookmark.BookmarkIconGroup gutter/bookmark bookmark
 consulo.bookmark.BookmarkIconGroup toolWindow/bookmarks bookmark
 consulo.java.language.impl.JavaPsiImplIconGroup java extra:java
 consulo.java.language.impl.JavaPsiImplIconGroup fileTypes/java extra:java
+consulo.csharp.lang.psi.CSharpPsiIconGroup csharp extra:csharp
+consulo.platform.base.PlatformIconGroup fileTypes/xml extra:xml
+consulo.platform.base.PlatformIconGroup fileTypes/dtd extra:xml
+consulo.platform.base.PlatformIconGroup fileTypes/properties extra:config
+consulo.platform.base.PlatformIconGroup fileTypes/html extra:html
+consulo.platform.base.PlatformIconGroup fileTypes/xhtml extra:html
+consulo.platform.base.PlatformIconGroup fileTypes/archive extra:zip
+consulo.platform.base.PlatformIconGroup fileTypes/ignored extra:git
+consulo.css.CssIconGroup cssFile extra:css
+consulo.json.JsonIconGroup json extra:json
+consulo.javascript.JavaScriptIconGroup javaScript extra:javascript
+consulo.javascript.JavaScriptIconGroup ecmaScript extra:javascript
+consulo.javascript.JavaScriptIconGroup typeScript extra:typescript
+consulo.javascript.JavaScriptIconGroup jsx extra:react
+consulo.markdown.MarkdownIconGroup MarkdownPlugin extra:markdown
+consulo.groovy.psi.GroovyPsiIconGroup groovy/groovyFile extra:groovy
+consulo.groovy.psi.GroovyPsiIconGroup groovy/groovy_16x16 extra:groovy
+consulo.gradle.GradleIconGroup kotlinGradleScript extra:gradle
+consulo.rust.RustIconGroup rustFile extra:rust
+consulo.toml.TomlIconGroup toml-file extra:config

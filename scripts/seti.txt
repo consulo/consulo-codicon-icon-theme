@@ -1,0 +1,18 @@
+# The pictures made of the Seti file icons of Visual Studio Code, for scripts/extra:
+# <picture name> <icon definition of the Seti theme (vs-seti-icon-theme.json)>
+java _java
+csharp _c-sharp
+xml _xml
+config _config
+html _html_3
+css _css
+json _json
+markdown _markdown
+javascript _javascript
+typescript _typescript
+react _react
+groovy _grails
+gradle _gradle
+rust _rust
+zip _zip
+git _git
